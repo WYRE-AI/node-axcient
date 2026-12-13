@@ -57,7 +57,7 @@
   },
   "homepage": "https://github.com/WYRE-AI/node-axcient#readme",
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=22.0.0"
   },
   "dependencies": {},
   "devDependencies": {
